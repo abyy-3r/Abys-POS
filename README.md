@@ -6,7 +6,7 @@
 
 ![Language](https://img.shields.io/badge/LANGUAGE-C-blue?style=for-the-badge&logo=c)
 ![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS-0078D6?style=for-the-badge&logo=windows)
-![Status](https://img.shields.io/badge/STATUS-FINISHED-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-BETA-green?style=for-the-badge)
 
 <br>
 
