@@ -52,7 +52,6 @@ To meet academic standards and optimize performance, the system uses:
 ---
 
 | Information |
-| :--- | :--- |
 
 | **Developers** | **Briana Dueñas and Melanie Sampedro** |
 
