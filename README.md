@@ -51,13 +51,9 @@ To meet academic standards and optimize performance, the system uses:
 
 ---
 
-## 🎓 Academic Details
-
-| Field | Information |
+| Information |
 | :--- | :--- |
-| **Institution** | Escuela Politécnica Nacional (EPN) |
-| **Subject** | Programming I |
-| **Degree** | Data Science and AI Engineering |
+
 | **Developers** | **Briana Dueñas and Melanie Sampedro** |
 
 ---
